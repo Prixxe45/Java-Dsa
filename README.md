@@ -36,6 +36,7 @@
 | ------- |
 | [0048-rotate-image](https://github.com/Prixxe45/Java-Dsa/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Prixxe45/Java-Dsa/tree/master/0066-plus-one) |
+| [0509-fibonacci-number](https://github.com/Prixxe45/Java-Dsa/tree/master/0509-fibonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -62,4 +63,13 @@
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/Prixxe45/Java-Dsa/tree/master/0118-pascals-triangle) |
+| [0509-fibonacci-number](https://github.com/Prixxe45/Java-Dsa/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Prixxe45/Java-Dsa/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Prixxe45/Java-Dsa/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
